@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>Interrupted disclosure</title
+  ><style>
+    body {
+      font: 1rem system-ui;
+      padding: 2rem;
+    }
+    button,
+    a {
+      padding: 0.8rem;
+      font: inherit;
+    }
+    section {
+      margin-top: 1rem;
+      padding: 1rem;
+      border: 1px solid #aaa;
+      width: fit-content;
+      border-radius: 1rem;
+      transform-origin: top left;
+      transition:
+        opacity 180ms ease-out,
+        transform 180ms ease-out;
+    }
+    section[inert] {
+      opacity: 0;
+      transform: translateY(-4px) scale(0.97);
+      transition-duration: 120ms;
+      pointer-events: none;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      section {
+        transition: none;
+      }
+    }
+  </style>
+  <button aria-controls="details" aria-expanded="false">Invoice details</button>
+  <section id="details" inert>Paid on 4 May <button>Close</button></section>
+  <script>
+    const [toggle, close] = document.querySelectorAll("button"),
+      panel = document.querySelector("section");
+    function setOpen(open) {
+      if (!open && panel.contains(document.activeElement)) toggle.focus();
+      toggle.setAttribute("aria-expanded", String(open));
+      panel.inert = !open;
+    }
+    toggle.onclick = () => setOpen(panel.inert);
+    close.onclick = () => setOpen(false);
+    toggle.onkeydown = panel.onkeydown = (e) => {
+      if (!e.defaultPrevented && e.key === "Escape" && !e.target.closest("dialog,[role=dialog]"))
+        setOpen(false);
+    };
+  </script>
+</html>

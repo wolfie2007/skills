@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write interface copy"
+  short_description: "Write UI labels, errors and recovery messages"
+  default_prompt: "Use $write-interface-copy. Rewrite the team removal dialog and its failure states using our existing product vocabulary."

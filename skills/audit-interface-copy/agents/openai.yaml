@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit interface copy"
+  short_description: "Spot filler and misleading action labels"
+  default_prompt: "Use $audit-interface-copy. Review the onboarding screens for AI filler and misleading button labels. Preserve necessary instructions."

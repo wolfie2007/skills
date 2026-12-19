@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose a type system"
+  short_description: "Compare fonts and set type roles with real content"
+  default_prompt: "Use $choose-typography. Choose a type system for our pricing page and billing dashboard. Keep the brand recognizable."

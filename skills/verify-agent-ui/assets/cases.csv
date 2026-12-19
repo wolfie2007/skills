@@ -1,0 +1,8 @@
+case,change,expected evidence,false positive to reject
+baseline,select signed record,opened file contains signed status,correct filename
+order,reverse same records,same record ID and content,correct row index
+identity,duplicate display title,correct account and date,title equality
+rejection,deny access,no artifact and useful recovery,success toast
+race,delay first response and change selection,selection and resulting artifact both match second ID,request count alone
+persistence,reopen saved change independently,authoritative read matches value,cached screen
+boundary,repeat with keyboard at narrow width,visible focus and correct result,pointer test only

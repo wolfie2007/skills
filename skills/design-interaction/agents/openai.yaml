@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design control behavior"
+  short_description: "Handle pending edits, retries and competing input"
+  default_prompt: "Use $design-interaction. Make a save button that keeps new edits safe while a save is pending."

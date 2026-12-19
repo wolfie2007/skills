@@ -1,55 +1,50 @@
-# Agent Skills
+# Skills for interface design
 
-A curated, public collection of independently installable [Agent Skills](https://agentskills.io/) maintained by [wolfie2007](https://github.com/wolfie2007).
+24 independent [Agent Skills](https://agentskills.io/) by [Waqas](https://github.com/wolfie2007). Choose the decision you need help with or review an existing interface. Each folder includes instructions, a starting request and a tool or working example you can use locally.
 
-Each skill in this repository is designed as a self-contained, technically rigorous operational guide—covering exact activation boundaries, concrete workflows, failure recovery, and verification criteria rather than generic advice.
+## Install
 
-## Available Skills
+From your project, use the [Skills CLI](https://github.com/vercel-labs/skills) to install one skill.
 
-| Skill | Description | Intended Audience | Directory |
-| --- | --- | --- | --- |
-| `classroom-material-sync` | End-to-end pipeline for reading Google Classroom courses/posts, resolving and downloading or exporting Google Drive attachments, and committing them to an offline-first local library in Flutter/Dart student apps. | Flutter/Dart mobile engineers building offline-first student apps with Google Classroom & Drive integration (Android-first). | [.agents/skills/classroom-material-sync](.agents/skills/classroom-material-sync) |
-
-## Installation
-
-### Using `npx skills` (Skills CLI)
-
-Install a specific skill directly from this repository:
-
-```bash
-npx skills add wolfie2007/agent-skills --skill classroom-material-sync
+```sh
+npx skills add wolfie2007/skills --skill choose-typography
 ```
 
-Or install all skills from this repository:
+To browse all 24, run `npx skills add wolfie2007/skills --list`. For manual installation, copy an entire folder under [skills](skills) into your agent’s skills directory. Keep the scripts and assets beside SKILL.md.
 
-```bash
-npx skills add wolfie2007/agent-skills
-```
+## Find a skill
 
-### Manual Installation
+| Subject            | Design or improve                                                | Review or diagnose                                              |
+| ------------------ | ---------------------------------------------------------------- | --------------------------------------------------------------- |
+| Typography         | [Choose a type system](skills/choose-typography/SKILL.md)        | [Audit typography](skills/audit-typography/SKILL.md)            |
+| Color              | [Build a color palette](skills/design-color-roles/SKILL.md)      | [Audit color and contrast](skills/audit-color/SKILL.md)         |
+| Geometry           | [Choose corner radii](skills/shape-interface/SKILL.md)           | [Audit shape and alignment](skills/audit-geometry/SKILL.md)     |
+| Layout             | [Plan a responsive layout](skills/plan-layout/SKILL.md)          | [Audit responsive layouts](skills/audit-layout/SKILL.md)        |
+| Motion             | [Design a transition](skills/design-motion/SKILL.md)             | [Audit motion](skills/audit-motion/SKILL.md)                    |
+| Interaction Design | [Design control behavior](skills/design-interaction/SKILL.md)    | [Stress-test controls](skills/audit-interaction/SKILL.md)       |
+| User Experience    | [Design a user flow](skills/design-user-flow/SKILL.md)           | [Audit a user journey](skills/audit-user-flow/SKILL.md)         |
+| Accessibility      | [Plan keyboard and focus behavior](skills/design-focus/SKILL.md) | [Audit accessibility](skills/audit-accessibility/SKILL.md)      |
+| Design Systems     | [Extract a shared component](skills/extract-component/SKILL.md)  | [Audit design tokens](skills/audit-tokens/SKILL.md)             |
+| Interface Writing  | [Write interface copy](skills/write-interface-copy/SKILL.md)     | [Audit interface copy](skills/audit-interface-copy/SKILL.md)    |
+| Performance        | [Speed up the first view](skills/improve-load/SKILL.md)          | [Diagnose slow interactions](skills/diagnose-latency/SKILL.md)  |
+| Designing with AI  | [Write an interface brief](skills/brief-interface/SKILL.md)      | [Verify an AI-built interface](skills/verify-agent-ui/SKILL.md) |
 
-Copy any skill directory from `.agents/skills/<skill-name>` into your project's `.agents/skills/` (or your agent's global skills directory).
+## Try a pair
 
-## Compatibility
+> Use $choose-typography to compare our current typeface with a second option on the pricing page. Keep the brand face for the headline. Check the longest plan name, yearly amount and translated checkout button.
 
-- **Verified:**
-  - Follows the [Agent Skills specification](https://agentskills.io/specification) (`SKILL.md` with valid YAML frontmatter `name` and `description`).
-  - `classroom-material-sync`: Verified for structure, frontmatter, and absence of private project dependencies.
-- **Assumed:**
-  - Compatible with coding agents that support the `.agents/skills/` convention (such as Antigravity, Claude Code, Codex, Cursor, and OpenCode).
+> Use $audit-typography to review the result across the page and billing dialog. Test narrow screens and a failed font load. Show me the affected selector and the smallest fix for each confirmed issue. Leave the code unchanged.
 
-## Skill Quality Standards
+## Tools
 
-Every skill in this repository must meet the following standards before being accepted:
+- Open HTML specimens locally. Use the CSV and text files as starting points with test data.
+- Run `.mjs` tools with Node.js from the skill directory. See the specific skill for arguments. No package installation is needed.
+- Browser probes are JavaScript function expressions. Review the source first. Evaluate the file contents in a trusted local test page, then call the resulting function with the arguments in the skill. For example, paste the contents of `audit-typography/scripts/inventory.js` into DevTools, then run `$_(document.body)` in Chromium. Work on test data and keep any collected identifiers or page text private. Call `stop()` on recording handles when finished.
 
-1. **Originality:** Solves a specific, non-trivial problem with concrete workflows or domain knowledge not adequately covered by generic documentation.
-2. **Technical Substance:** Defines exact activation conditions, inputs/outputs, operational workflows, constraints, failure recovery procedures, and verification criteria.
-3. **Structure:** Valid YAML frontmatter, one standalone directory per skill, progressive disclosure for supporting references, and no private project dependencies.
+Run `node --test tests/*.test.mjs` from this repository to check the packages and calculators. Browser review still needs a rendered interface.
 
-## Contributing
+## Influences
 
-Contributions and issue reports are welcome. Before proposing a new skill, ensure it meets the quality standards above and includes no fabricated claims or unverified references.
+[Interfaces](https://interfaces.dev/skills), [Emil Kowalski](https://github.com/emilkowalski/skills), [Brad Frost](https://github.com/bradfrost/skills), [Impeccable](https://github.com/pbakaus/impeccable) and [Addy Osmani](https://github.com/addyosmani/agent-skills) informed the focus on small tasks, real examples and verifiable outcomes. The instructions and tools here are original.
 
-## License
-
-This repository is licensed under the [MIT License](LICENSE), preserving any existing third-party licensing requirements where applicable.
+[MIT license](LICENSE)

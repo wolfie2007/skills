@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write an interface brief"
+  short_description: "Define a scoped task and testable acceptance checks"
+  default_prompt: "Use $brief-interface. Turn “make file sharing easier” into a concrete, testable brief using this project’s existing components."

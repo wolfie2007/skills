@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build a color palette"
+  short_description: "Map a brand palette to components and states"
+  default_prompt: "Use $design-color-roles. Build light and dark themes around our yellow brand color, including hover, selection and errors."

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><title>
+    Compare type
+  </title>
+  <style>
+    body {
+      font: 1rem/1.5 system-ui;
+      margin: 4vw;
+      color: #172039;
+      background: #f7f8fa;
+    }
+    main,
+    form {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+      gap: 2vw;
+    }
+    article {
+      padding: 1.25rem;
+      border: 1px solid #d6d9e1;
+      background: white;
+      border-radius: 1rem;
+      overflow-wrap: anywhere;
+    }
+    h2 {
+      font-size: 2em;
+      line-height: 1.1;
+    }
+    section {
+      width: 100%;
+      max-width: var(--measure, 480px);
+    }
+    b {
+      font-variant-numeric: tabular-nums;
+      white-space: pre-line;
+    }
+    button,
+    input {
+      font: inherit;
+      padding: 0.45em;
+      border: 1px solid #ccd0db;
+      border-radius: 8px;
+    }
+    input {
+      box-sizing: border-box;
+      width: 100%;
+      display: block;
+      margin-bottom: 1em;
+    }
+    input:invalid {
+      outline: 2px solid #c21d1d;
+    }
+  </style>
+  <h1>Compare type</h1>
+  <form onsubmit="return false">
+    <label>Headline<input id="title" value="Annual team subscription" /></label
+    ><label
+      >Paragraph<input
+        id="body"
+        value="The new price applies when your plan renews on 12 October. Your team keeps access until then." /></label
+    ><label>Action<input id="action" value="Review changes" /></label
+    ><label
+      >Column width in pixels<input type="number" id="measure" min="120" max="900" value="480"
+    /></label>
+  </form>
+  <main></main>
+  <script>
+    const get = (id) => document.getElementById(id).value;
+    for (const family of ["system-ui", "Georgia,serif"]) {
+      const a = document.createElement("article");
+      a.innerHTML =
+        '<label>Family stack<input></label><label>Base size in pixels<input type="number" min="9" max="80" value="16"></label><section><small></small><h2></h2><p></p><p>Invoice I10lO · Équipe · Zoë</p><b>$1,088.45<br>$1,111.11</b><p><button>Review changes</button></p></section>';
+      const [stack, size] = a.querySelectorAll("input");
+      stack.value = family;
+      document.querySelector("main").append(a);
+      const box = a.querySelector("section");
+      function refresh() {
+        box.style.fontFamily = stack.value;
+        if (size.value && size.validity.valid) box.style.fontSize = size.value + "px";
+        if (get("measure") && document.getElementById("measure").validity.valid)
+          box.style.maxWidth = get("measure") + "px";
+        for (const [tag, id] of [
+          ["h2", "title"],
+          ["p", "body"],
+          ["button", "action"],
+        ])
+          box.querySelector(tag).textContent = get(id);
+        box.querySelector("small").textContent = box.clientWidth + " px";
+      }
+      document.addEventListener("input", refresh);
+      new ResizeObserver(refresh).observe(box);
+      refresh();
+    }
+  </script>
+</html>

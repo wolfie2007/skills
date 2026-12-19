@@ -1,0 +1,25 @@
+theme,role,foreground,background,second cue,verify
+light,page,#171717,#FFFFFF,label,component
+light,raised,#171717,#F6F7FA,label,component
+light,button,#171717,#FFDA44,label,component
+light,hover,#171717,#FFCB22,label,component
+light,pressed,#171717,#F4BF11,label,component
+light,focus,#1647AB,#FFFFFF,offset ring,component
+light,raised-focus,#1647AB,#F6F7FA,offset ring,component
+light,selected,#171717,#F6F7FA,check,component
+dark,page,#F1F3FA,#151515,label,component
+dark,raised,#F1F3FA,#222222,label,component
+dark,button,#171717,#FFDA44,label,component
+dark,hover,#171717,#FFE781,label,component
+dark,pressed,#171717,#F4BF11,label,component
+dark,focus,#ACCAFF,#151515,offset ring,component
+dark,raised-focus,#ACCAFF,#222222,offset ring,component
+dark,selected,#F1F3FA,#222222,check,component
+light,selected-before,#707070,#DCEAFF,check,label
+light,selected-after,#555555,#DCEAFF,check,label
+light,error,#AC2424,#FFFFFF,error text,message
+dark,error,#FFAAAA,#151515,error text,message
+light,link,#1647AB,#FFFFFF,underline,label
+dark,link,#ACCAFF,#151515,underline,label
+light,disabled,#555555,#F6F7FA,disabled attribute,inactive
+dark,disabled,#BDBDBD,#222222,disabled attribute,inactive

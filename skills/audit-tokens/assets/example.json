@@ -1,0 +1,19 @@
+{
+  "color": {
+    "blue": {
+      "$value": "#3366ff"
+    },
+    "selected": {
+      "$value": "{color.blue}"
+    },
+    "error": {
+      "$value": "{color.red}"
+    },
+    "a": {
+      "$value": "{color.b}"
+    },
+    "b": {
+      "$value": "{color.a}"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stress-test controls"
+  short_description: "Test controls with repeated and mixed input"
+  default_prompt: "Use $audit-interaction. Try to break the invite picker with fast typing, delayed results and keyboard selection."

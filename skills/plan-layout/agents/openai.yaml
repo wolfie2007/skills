@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan a responsive layout"
+  short_description: "Choose breakpoints from usable content widths"
+  default_prompt: "Use $plan-layout. Make our inbox work in a full window and a split view without losing the selected message."

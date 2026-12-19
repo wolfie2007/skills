@@ -1,0 +1,12 @@
+state,event,visible response,data invariant,next action,owner
+dirty,submit,Saving,freeze submitted revision,continue editing,editor
+pending,edit,Saving,keep newer draft,continue editing,editor
+pending,duplicate submit,Saving,one write per intent,wait,submit handler
+pending,confirmed unchanged,Saved,store confirmed version,edit,response handler
+pending,confirmed newer draft,Unsaved changes,keep newer draft,save latest,response handler
+pending,rejected,Could not save,keep draft,correct or retry,response handler
+pending,connection lost,Checking save status,do not assume failure,verify result,request coordinator
+pending,switch object,show new object,route response to original object,edit new object,router
+checking,confirmed,Saved submitted version,preserve newer draft,compare current version,reconciler
+checking,known failure,Could not save,keep edits,retry,reconciler
+checking,still unknown,Status unavailable,retain draft,check again,reconciler

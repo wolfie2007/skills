@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit accessibility"
+  short_description: "Test keyboard access, names, contrast and feedback"
+  default_prompt: "Use $audit-accessibility. Audit account signup without a mouse. Include password errors, the consent dialog and confirmation."

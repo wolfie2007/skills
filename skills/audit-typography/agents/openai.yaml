@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit typography"
+  short_description: "Check hierarchy, overflow and font fallback"
+  default_prompt: "Use $audit-typography. Audit the whole dashboard, including filters, tables, dialogs and mobile states. Show the worst reading problems first."

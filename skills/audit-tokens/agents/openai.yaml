@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit design tokens"
+  short_description: "Find broken aliases and trace theme mismatches"
+  default_prompt: "Use $audit-tokens. Trace the selected row color from CSS to source tokens across both themes."

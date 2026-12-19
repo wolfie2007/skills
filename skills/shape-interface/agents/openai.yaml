@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose corner radii"
+  short_description: "Fit corners to nested surfaces and controls"
+  default_prompt: "Use $shape-interface. Set the corner rules for our card, its inset image and the controls over it."

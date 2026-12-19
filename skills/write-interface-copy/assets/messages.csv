@@ -1,0 +1,7 @@
+state,evidence,heading,body,action,secondary action
+confirm,membership only,Remove {name} from {team}?,Their account will stay active.,Remove member,Cancel
+pending,request running,Removing {name}…,,,
+success,membership revoked,Removed {name} from {team},,Done,
+denied,admins only,You need admin access,Ask a team admin to remove this member.,Close,
+unknown,timeout,Removal status unknown,Check whether {name} is still on the team.,View members,
+rejected,known no change,Couldn’t remove {name},They still have access.,Try again,Cancel

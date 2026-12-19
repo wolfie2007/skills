@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose slow interactions"
+  short_description: "Separate handler work from delay and painting"
+  default_prompt: "Use $diagnose-latency. Find why filtering a long table feels slow after typing. Compare a short and a large result set."

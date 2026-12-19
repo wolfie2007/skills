@@ -1,0 +1,8 @@
+event,origin,destination,assertion
+open delete,row action,cancel button,dialog name is available
+tab boundary,last modal control,next document stop inside modal,background stays inert
+shift tab boundary,first modal control,next document stop inside modal,ring visible
+escape,inner modal,its opener,outer modal still active
+rejected,confirm,usable retry or error summary,error announced once
+delete,row action,next surviving row action,deleted row gone
+delete final item,row action,empty state action,focus not lost to body

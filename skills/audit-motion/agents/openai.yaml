@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit motion"
+  short_description: "Trace animation jumps and stale finishes"
+  default_prompt: "Use $audit-motion. Check our drawer for flicker when reopened quickly, including reduced motion."

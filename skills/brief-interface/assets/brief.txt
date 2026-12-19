@@ -1,0 +1,9 @@
+Example only. Replace bracketed fields with verified project facts before use.
+
+A project editor wants to share one file with a teammate. Keep the file private to everyone else. Use [route and file] and reuse [existing member picker] for selection. Keep [permission check] authoritative. Do not change link visibility or unrelated settings.
+
+Show who will gain access and the role before confirmation. Use the existing read-only role only if supported. Explain a permission denial and retain a safe selection on retry. Show success only after confirmation.
+
+Use a local service double and fake accounts. Do not send email. Open two files with the same display name in different folders. Share the second with a new reader. Verify the request contains the intended file ID and recipient. Include two teammates with the same name but distinct test addresses. Confirm the exact recipient ID and that the other account gained nothing. Reset fixture permissions before each attempt. Reverse the file order and repeat. Reject one request and check that no grant appears. Verify keyboard dismissal returns focus.
+
+Run [verified test command]. Return changed files, observed results and any checks still needing a live integration.

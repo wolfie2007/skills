@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit responsive layouts"
+  short_description: "Expose clipping, overflow and uneven gutters"
+  default_prompt: "Use $audit-layout. Find the widths where the product list or its filters stop fitting. Include the filter drawer."

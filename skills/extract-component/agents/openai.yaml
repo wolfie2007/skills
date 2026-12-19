@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extract a shared component"
+  short_description: "Extract shared UI without merging unrelated behavior"
+  default_prompt: "Use $extract-component. Compare our project and billing notices. Extract the shared part and migrate one caller."

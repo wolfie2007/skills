@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit a user journey"
+  short_description: "Trace lost context and unconfirmed outcomes"
+  default_prompt: "Use $audit-user-flow. Audit the receipt journey from an emailed link and from account settings."

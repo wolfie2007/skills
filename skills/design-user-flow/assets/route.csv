@@ -1,0 +1,8 @@
+entry,decision,action,persisted result,back or return,failure recovery
+Project members,who needs access,Add people,none,restore member filter,show permission owner
+Invite draft,which role,Review access,none,retain safe draft,mark existing members
+Review,confirm scope,Send invitations,one receipt per accepted address,return to members,check ambiguous results
+Results,which failed,Retry confirmed failures,only confirmed successes,show pending status,edit rejected addresses
+Rejected,correct address,Edit address,retain successes,restore review,validate again
+Unknown,check pending invitation,Check members,no duplicate send,refresh receipts,contact owner if unresolved
+Resume,check saved batch,Review results,load durable receipts,restore safe draft,reconcile unknown before resend

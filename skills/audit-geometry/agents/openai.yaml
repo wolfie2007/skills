@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit shape and alignment"
+  short_description: "Inspect shape, alignment and pointer targets"
+  default_prompt: "Use $audit-geometry. Inspect toolbar icons and nested thumbnail cards at normal size and zoom."

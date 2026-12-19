@@ -1,0 +1,4 @@
+interface:
+  display_name: "Speed up the first view"
+  short_description: "Find and reduce delays in the first useful view"
+  default_prompt: "Use $improve-load. Make the pricing page load faster on a cold mobile connection without moving the signup button."

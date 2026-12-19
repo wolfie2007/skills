@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan keyboard and focus behavior"
+  short_description: "Map focus across dialogs, errors and deletion"
+  default_prompt: "Use $design-focus. Fix keyboard navigation in our delete dialog when the original row disappears."

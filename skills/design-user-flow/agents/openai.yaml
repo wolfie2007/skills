@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design a user flow"
+  short_description: "Plan a complete task and its recovery paths"
+  default_prompt: "Use $design-user-flow. Design an invitation flow for a workspace where some guests already have access."

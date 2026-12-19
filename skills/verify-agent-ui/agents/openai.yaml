@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify an AI-built interface"
+  short_description: "Verify generated UI against real outcomes"
+  default_prompt: "Use $verify-agent-ui. Verify the generated download screen. Reverse the list and check the actual file contents."

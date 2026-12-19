@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit color and contrast"
+  short_description: "Measure contrast across surfaces and themes"
+  default_prompt: "Use $audit-color. Check our checkout in both themes, including selected delivery options and error messages."

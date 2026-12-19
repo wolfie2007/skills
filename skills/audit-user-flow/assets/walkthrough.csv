@@ -1,0 +1,5 @@
+run,entry,goal,choice,expected,observed,retained,lost,proof,uncertainty
+first,account settings,provide proof of payment,,,,,,,
+return,filtered history,provide proof of payment,,,,,,,
+correction,wrong month,change month without redoing search,,,,,,,
+interrupted,expired link,recover access safely,,,,,,,

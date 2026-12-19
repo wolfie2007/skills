@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design a transition"
+  short_description: "Make transitions interruptible and responsive"
+  default_prompt: "Use $design-motion. Make the account menu open from its trigger, reverse mid-flight and respect reduced motion."
