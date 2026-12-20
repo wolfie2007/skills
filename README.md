@@ -14,20 +14,22 @@ To browse all 24, run `npx skills add wolfie2007/skills --list`. For manual inst
 
 ## Find a skill
 
+Each folder includes an EXAMPLE.md with a request to try and a way to check the answer. Use sample data for actions that send messages, change access or move money.
+
 | Subject            | Design or improve                                                | Review or diagnose                                              |
 | ------------------ | ---------------------------------------------------------------- | --------------------------------------------------------------- |
-| Typography         | [Choose a type system](skills/choose-typography/SKILL.md)        | [Audit typography](skills/audit-typography/SKILL.md)            |
-| Color              | [Build a color palette](skills/design-color-roles/SKILL.md)      | [Audit color and contrast](skills/audit-color/SKILL.md)         |
-| Geometry           | [Choose corner radii](skills/shape-interface/SKILL.md)           | [Audit shape and alignment](skills/audit-geometry/SKILL.md)     |
-| Layout             | [Plan a responsive layout](skills/plan-layout/SKILL.md)          | [Audit responsive layouts](skills/audit-layout/SKILL.md)        |
-| Motion             | [Design a transition](skills/design-motion/SKILL.md)             | [Audit motion](skills/audit-motion/SKILL.md)                    |
-| Interaction Design | [Design control behavior](skills/design-interaction/SKILL.md)    | [Stress-test controls](skills/audit-interaction/SKILL.md)       |
-| User Experience    | [Design a user flow](skills/design-user-flow/SKILL.md)           | [Audit a user journey](skills/audit-user-flow/SKILL.md)         |
-| Accessibility      | [Plan keyboard and focus behavior](skills/design-focus/SKILL.md) | [Audit accessibility](skills/audit-accessibility/SKILL.md)      |
-| Design Systems     | [Extract a shared component](skills/extract-component/SKILL.md)  | [Audit design tokens](skills/audit-tokens/SKILL.md)             |
-| Interface Writing  | [Write interface copy](skills/write-interface-copy/SKILL.md)     | [Audit interface copy](skills/audit-interface-copy/SKILL.md)    |
-| Performance        | [Speed up the first view](skills/improve-load/SKILL.md)          | [Diagnose slow interactions](skills/diagnose-latency/SKILL.md)  |
-| Designing with AI  | [Write an interface brief](skills/brief-interface/SKILL.md)      | [Verify an AI-built interface](skills/verify-agent-ui/SKILL.md) |
+| Typography         | [Choose a type system](skills/choose-typography/SKILL.md) · [Example](skills/choose-typography/EXAMPLE.md)        | [Audit typography](skills/audit-typography/SKILL.md) · [Example](skills/audit-typography/EXAMPLE.md)            |
+| Color              | [Build a color palette](skills/design-color-roles/SKILL.md) · [Example](skills/design-color-roles/EXAMPLE.md)      | [Audit color and contrast](skills/audit-color/SKILL.md) · [Example](skills/audit-color/EXAMPLE.md)         |
+| Geometry           | [Choose corner radii](skills/shape-interface/SKILL.md) · [Example](skills/shape-interface/EXAMPLE.md)           | [Audit shape and alignment](skills/audit-geometry/SKILL.md) · [Example](skills/audit-geometry/EXAMPLE.md)     |
+| Layout             | [Plan a responsive layout](skills/plan-layout/SKILL.md) · [Example](skills/plan-layout/EXAMPLE.md)          | [Audit responsive layouts](skills/audit-layout/SKILL.md) · [Example](skills/audit-layout/EXAMPLE.md)        |
+| Motion             | [Design a transition](skills/design-motion/SKILL.md) · [Example](skills/design-motion/EXAMPLE.md)             | [Audit motion](skills/audit-motion/SKILL.md) · [Example](skills/audit-motion/EXAMPLE.md)                    |
+| Interaction Design | [Design control behavior](skills/design-interaction/SKILL.md) · [Example](skills/design-interaction/EXAMPLE.md)    | [Stress-test controls](skills/audit-interaction/SKILL.md) · [Example](skills/audit-interaction/EXAMPLE.md)       |
+| User Experience    | [Design a user flow](skills/design-user-flow/SKILL.md) · [Example](skills/design-user-flow/EXAMPLE.md)           | [Audit a user journey](skills/audit-user-flow/SKILL.md) · [Example](skills/audit-user-flow/EXAMPLE.md)         |
+| Accessibility      | [Plan keyboard and focus behavior](skills/design-focus/SKILL.md) · [Example](skills/design-focus/EXAMPLE.md) | [Audit accessibility](skills/audit-accessibility/SKILL.md) · [Example](skills/audit-accessibility/EXAMPLE.md)      |
+| Design Systems     | [Extract a shared component](skills/extract-component/SKILL.md) · [Example](skills/extract-component/EXAMPLE.md)  | [Audit design tokens](skills/audit-tokens/SKILL.md) · [Example](skills/audit-tokens/EXAMPLE.md)             |
+| Interface Writing  | [Write interface copy](skills/write-interface-copy/SKILL.md) · [Example](skills/write-interface-copy/EXAMPLE.md)     | [Audit interface copy](skills/audit-interface-copy/SKILL.md) · [Example](skills/audit-interface-copy/EXAMPLE.md)    |
+| Performance        | [Speed up the first view](skills/improve-load/SKILL.md) · [Example](skills/improve-load/EXAMPLE.md)          | [Diagnose slow interactions](skills/diagnose-latency/SKILL.md) · [Example](skills/diagnose-latency/EXAMPLE.md)  |
+| Designing with AI  | [Write an interface brief](skills/brief-interface/SKILL.md) · [Example](skills/brief-interface/EXAMPLE.md)      | [Verify an AI-built interface](skills/verify-agent-ui/SKILL.md) · [Example](skills/verify-agent-ui/EXAMPLE.md) |
 
 ## Try a pair
 

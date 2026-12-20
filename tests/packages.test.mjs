@@ -72,3 +72,16 @@ test("Token graph fails closed on ambiguous or unresolved leaves", (t) => {
     assert.equal(resolve({ a: { $value: value } }).status, 1);
   assert.equal(resolve({ "a.b": { $value: "{x}" }, a: { b: { $value: 1 } } }).status, 1);
 });
+test("Every published example is indexed and links to the installed files", () => {
+  const index = read(join(root, "../README.md"));
+  for (const name of readdirSync(root)) {
+    const folder = join(root, name);
+    const example = read(join(folder, "EXAMPLE.md"));
+    assert.ok(index.includes("(skills/" + name + "/EXAMPLE.md)"), name);
+    assert.match(example, /## Try it\s+> .+/);
+    assert.match(example, /## Check the answer\s+\S/);
+    const links = [...example.matchAll(/\]\(([^)]+)\)/g)].map(m => m[1]);
+    assert.ok(links.includes("SKILL.md") && links.length >= 2, name);
+    for (const link of links) assert.ok(existsSync(join(folder, link)), link);
+  }
+});
